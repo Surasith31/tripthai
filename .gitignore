@@ -1,0 +1,19 @@
+# ===== .NET Backend =====
+backend/bin/
+backend/obj/
+
+# Sensitive config (contains DB password, JWT keys)
+backend/appsettings.json
+backend/appsettings.Development.json
+backend/appsettings.Local.json
+
+# ===== React Frontend =====
+frontend/node_modules/
+frontend/dist/
+
+# ===== OS / Editor =====
+.DS_Store
+Thumbs.db
+*.user
+.vs/
+.vscode/settings.json
